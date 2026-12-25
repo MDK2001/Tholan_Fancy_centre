@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tholan Fancy Centre | Photos, Statues & Gifts</title>
+  <meta name="description" content="Traditional photos, handcrafted statues and unique gift items at Tholan Fancy Centre, Srivilliputtur.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Hind+Madurai:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --maroon: #681d25;
+      --deep-maroon: #431219;
+      --gold: #c89b3c;
+      --gold-light: #ead49a;
+      --cream: #fff9eb;
+      --paper: #f7eedb;
+      --ink: #34251d;
+      --muted: #78685b;
+      --white: #fffdf7;
+      --shadow: 0 12px 32px rgba(67,18,25,.11);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Hind Madurai', sans-serif; color: var(--ink); background: var(--cream); line-height: 1.7; }
+    a { color: inherit; }
+    .top-strip { background: var(--deep-maroon); color: var(--gold-light); text-align: center; padding: 7px 15px; font-size: 13px; letter-spacing: .5px; }
+    header { background: var(--cream); border-bottom: 3px double var(--gold); position: sticky; top: 0; z-index: 20; box-shadow: 0 4px 16px rgba(67,18,25,.06); }
+    .container { width: min(1160px, 92%); margin: auto; }
+    .nav { min-height: 88px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { display: flex; align-items: center; gap: 13px; text-decoration: none; }
+    .brand-mark { width: 52px; height: 52px; display: grid; place-items: center; border: 2px solid var(--gold); border-radius: 50%; color: var(--gold); font-size: 26px; line-height: 1; background: var(--white); }
+    .brand-name { color: var(--maroon); font: 700 27px/1.05 'Cormorant Garamond', serif; }
+    .brand-sub { color: var(--muted); font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+    nav { display: flex; align-items: center; flex-wrap: wrap; gap: 20px; }
+    nav a { text-decoration: none; color: var(--deep-maroon); font-weight: 600; font-size: 15px; }
+    nav a:hover { color: #a36d15; }
+    .cart-btn { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--gold); background: var(--maroon); color: #fff; padding: 8px 16px; border-radius: 3px; font-weight: 700; font-size: 14px; cursor: pointer; transition: .2s; }
+    .cart-btn:hover { background: var(--gold); color: var(--deep-maroon); }
+    .cart-count { background: var(--gold); color: var(--deep-maroon); border-radius: 50%; min-width: 20px; height: 20px; padding: 0 5px; font-size: 12px; display: inline-grid; place-items: center; font-weight: 700; }
+    .nav-cta, .button { display: inline-block; border: 1px solid var(--gold); background: var(--maroon); color: white; padding: 11px 22px; border-radius: 3px; text-decoration: none; font-weight: 700; transition: .2s; }
+    .nav-cta:hover, .button:hover { background: var(--gold); color: var(--deep-maroon); transform: translateY(-2px); }
+    .add-to-cart { margin-top: 10px; width: 100%; border: 1px solid var(--gold); background: var(--maroon); color: #fff; padding: 9px 14px; border-radius: 3px; font-weight: 600; font-size: 14px; cursor: pointer; transition: .2s; }
+    .add-to-cart:hover { background: var(--gold); color: var(--deep-maroon); }
+    .hero { position: relative; overflow: hidden; text-align: center; padding: 100px 20px 92px; color: var(--white); background: linear-gradient(120deg, rgba(49,12,18,.88), rgba(104,29,37,.78)), url('https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1400&q=80') center/cover; }
+    .hero:before, .hero:after { content: '✦'; position: absolute; color: rgba(234,212,154,.55); font-size: 90px; top: 22px; }
+    .hero:before { left: 7%; } .hero:after { right: 7%; }
+    .ornament { color: var(--gold-light); letter-spacing: 8px; font-size: 14px; margin-bottom: 14px; }
+    .hero h1 { font: 700 clamp(38px,6vw,64px)/1.05 'Cormorant Garamond', serif; margin-bottom: 18px; }
+    .hero p { max-width: 680px; margin: 0 auto 27px; color: #f7e9d0; font-size: 18px; }
+    .hero .button { background: var(--gold); color: var(--deep-maroon); }
+    .hero .button:hover { background: var(--white); }
+    .section { padding: 76px 0; }
+    .section.alt { background: var(--paper); border-top: 1px solid #eadbbd; border-bottom: 1px solid #eadbbd; }
+    .section-heading { text-align: center; margin-bottom: 34px; }
+    .section-heading .eyebrow { color: #a47728; text-transform: uppercase; letter-spacing: 3px; font-size: 12px; font-weight: 700; }
+    h2 { color: var(--maroon); font: 700 clamp(30px,4vw,42px)/1.1 'Cormorant Garamond', serif; margin: 7px 0 10px; }
+    .heading-rule { width: 90px; height: 12px; margin: 12px auto 0; border-top: 1px solid var(--gold); position: relative; }
+    .heading-rule:after { content: '◆'; position: absolute; top: -11px; left: 39px; padding: 0 5px; color: var(--gold); background: var(--cream); font-size: 12px; }
+    .alt .heading-rule:after { background: var(--paper); }
+    .intro { text-align: center; color: var(--muted); max-width: 720px; margin: 0 auto 28px; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .card { background: var(--white); border: 1px solid #e5d3ac; padding: 12px; box-shadow: var(--shadow); transition: transform .2s; display: flex; flex-direction: column; }
+    .card:hover { transform: translateY(-5px); }
+    .card img { width: 100%; height: 225px; object-fit: cover; display: block; background: #eee2c8; }
+    .card-body { padding: 15px 8px 10px; text-align: center; display: flex; flex-direction: column; flex: 1; justify-content: space-between; }
+    .card h3 { color: var(--deep-maroon); font: 700 23px 'Cormorant Garamond', serif; }
+    .price { color: #9a6a19; font-weight: 700; font-size: 19px; margin-top: 4px; }
+    .category-title { color: var(--maroon); font: 700 27px 'Cormorant Garamond', serif; margin: 35px 0 15px; border-bottom: 1px solid var(--gold-light); padding-bottom: 8px; }
+    .feature-row { display: grid; grid-template-columns: 1.1fr .9fr; gap: 34px; align-items: center; }
+    .feature-panel { padding: 30px; background: var(--white); border: 1px solid #e5d3ac; box-shadow: var(--shadow); }
+    .feature-panel p { color: var(--muted); margin: 10px 0; }
+    .store-info { background: var(--maroon); color: var(--white); padding: 32px; border: 4px double var(--gold); }
+    .store-info h3 { color: var(--gold-light); font: 700 29px 'Cormorant Garamond', serif; margin-bottom: 13px; }
+    .store-info p { margin: 8px 0; }
+    .store-info a { color: var(--gold-light); }
+    .gallery { display: grid; grid-template-columns: repeat(3,1fr); gap: 15px; }
+    .gallery img { width: 100%; height: 220px; object-fit: cover; border: 5px solid white; outline: 1px solid #e1c98f; box-shadow: var(--shadow); }
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+    .contact-box { background: var(--white); border: 1px solid #e5d3ac; padding: 28px; box-shadow: var(--shadow); }
+    .contact-box h3 { color: var(--maroon); font: 700 26px 'Cormorant Garamond',serif; margin-bottom: 15px; }
+    label { display: block; color: var(--deep-maroon); font-weight: 600; margin: 12px 0 5px; }
+    input, textarea { width: 100%; padding: 12px; border: 1px solid #d8c59d; background: #fffdf8; font: inherit; border-radius: 2px; }
+    textarea { min-height: 115px; resize: vertical; }
+    button { cursor: pointer; font: inherit; }
+    .contact-box .button { margin-top: 15px; }
+    .contact-box p { margin: 9px 0; color: var(--muted); }
+    footer { background: var(--deep-maroon); color: #f3dfb4; text-align: center; padding: 28px 15px; border-top: 4px double var(--gold); }
+    footer strong { color: white; font: 700 22px 'Cormorant Garamond',serif; }
+    .footer-links { margin-top: 10px; }
+    .footer-links a { color: var(--gold-light); margin: 0 10px; text-decoration: none; }
+
+    /* Cart Drawer */
+    .cart-overlay { position: fixed; inset: 0; background: rgba(0,0,0,.45); z-index: 40; display: none; }
+    .cart-overlay.open { display: block; }
+    .cart-drawer { position: fixed; top: 0; right: -420px; width: min(400px, 100%); height: 100%; background: var(--cream); border-left: 3px solid var(--gold); z-index: 50; display: flex; flex-direction: column; transition: right .28s ease; box-shadow: -8px 0 28px rgba(0,0,0,.18); }
+    .cart-drawer.open { right: 0; }
+    .cart-header { background: var(--deep-maroon); color: var(--gold-light); padding: 18px 20px; display: flex; align-items: center; justify-content: space-between; border-bottom: 2px solid var(--gold); }
+    .cart-header h3 { font: 700 24px 'Cormorant Garamond', serif; color: #fff; }
+    .cart-close { background: none; border: none; color: var(--gold-light); font-size: 26px; line-height: 1; cursor: pointer; }
+    .cart-items { flex: 1; overflow-y: auto; padding: 16px 20px; }
+    .cart-empty { text-align: center; color: var(--muted); padding: 40px 10px; }
+    .cart-item { display: flex; align-items: center; gap: 12px; background: var(--white); border: 1px solid #e5d3ac; padding: 10px; margin-bottom: 12px; }
+    .cart-item img { width: 58px; height: 58px; object-fit: cover; border: 1px solid #e5d3ac; }
+    .cart-item-info { flex: 1; }
+    .cart-item-title { font-weight: 700; color: var(--deep-maroon); font-size: 14px; line-height: 1.3; }
+    .cart-item-price { color: #9a6a19; font-size: 13px; font-weight: 600; }
+    .cart-qty { display: flex; align-items: center; gap: 6px; margin-top: 6px; }
+    .cart-qty button { width: 24px; height: 24px; border: 1px solid var(--gold); background: var(--cream); color: var(--deep-maroon); font-weight: 700; border-radius: 2px; line-height: 1; }
+    .cart-remove { background: none; border: none; color: #a12b2b; font-size: 13px; cursor: pointer; text-decoration: underline; }
+    .cart-footer { padding: 16px 20px; background: var(--paper); border-top: 2px solid var(--gold); }
+    .cart-total { display: flex; justify-content: space-between; font-weight: 700; font-size: 18px; color: var(--deep-maroon); margin-bottom: 12px; }
+    .cart-footer .button { width: 100%; text-align: center; }
+
+    @media (max-width: 800px) {
+      .nav { flex-direction: column; padding: 15px 0; }
+      nav { justify-content: center; gap: 13px 16px; }
+      .hero { padding: 78px 18px; }
+      .cards { grid-template-columns: repeat(2,1fr); }
+      .feature-row, .contact-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 520px) {
+      .cards, .gallery { grid-template-columns: 1fr 1fr; gap: 12px; }
+      .card img { height: 155px; }
+      .gallery img { height: 145px; }
+      .brand-name { font-size: 24px; }
+      .section { padding: 55px 0; }
+      .hero:before, .hero:after { font-size: 48px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-strip">✦ Traditional Photos • Handcrafted Statues • Unique Gifts ✦</div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home">
+        <span class="brand-mark">ௐ</span>
+        <span><span class="brand-name">Tholan Fancy Centre</span><br><span class="brand-sub">Tradition • Art • Elegance</span></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#home">Home</a><a href="#products">Products</a><a href="#about">About Us</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+        <button class="cart-btn" type="button" id="openCartBtn">🛒 Cart <span class="cart-count" id="cartCount">0</span></button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="ornament">✧ ❖ ✧ ❖ ✧</div>
+      <h1>Welcome to Tholan Fancy Centre</h1>
+      <p>Bring home the beauty of tradition. Explore beautiful god photos, handcrafted statues and special gift items for your home and loved ones.</p>
+      <a class="button" href="#products">Explore Our Collection</a>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading"><div class="eyebrow">Customer favourites</div><h2>Popular Collections</h2><div class="heading-rule"></div></div>
+        <div class="cards">
+          <article class="card"><img src="https://images.unsplash.com/photo-1567591414240-e9c1e59f3e06?auto=format&fit=crop&w=800&q=80" alt="Lord Ganesha framed photo with peacocks"><div class="card-body"><div><h3>Framed Photo Print</h3><div class="price">₹799</div></div><button class="add-to-cart" data-name="Framed Photo Print" data-price="799" data-img="https://images.unsplash.com/photo-1567591414240-e9c1e59f3e06?auto=format&fit=crop&w=800&q=80">Add to Cart</button></div></article>
+          <article class="card"><img src="https://images.unsplash.com/photo-1609766857041-ed402ea8069a?auto=format&fit=crop&w=800&q=80" alt="Handcrafted bronze idol statue"><div class="card-body"><div><h3>Handcrafted Statue</h3><div class="price">₹1,499</div></div><button class="add-to-cart" data-name="Handcrafted Statue" data-price="1499" data-img="https://images.unsplash.com/photo-1609766857041-ed402ea8069a?auto=format&fit=crop&w=800&q=80">Add to Cart</button></div></article>
+          <article class="card"><img src="https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&w=800&q=80" alt="Radha Krishna peacock gift frame"><div class="card-body"><div><h3>Special Gift Items</h3><div class="price">Visit Store</div></div><button class="add-to-cart" data-name="Special Gift Items" data-price="0" data-img="https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&w=800&q=80">Add to Cart</button></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="products">
+      <div class="container">
+        <div class="section-heading"><div class="eyebrow">Made to add beauty to your home</div><h2>Our Products</h2><div class="heading-rule"></div></div>
+        <p class="intro">Discover our collection of devotional photos, traditional frames and decorative statues. Visit the store for more designs and sizes.</p>
+        <h3 class="category-title">✦ Photo Frames</h3>
+        <div class="cards">
+          <article class="card"><img src="https://images.unsplash.com/photo-1621319332247-ce870cdad56c?auto=format&fit=crop&w=800&q=80" alt="Golden Finish Murugan Photo"><div class="card-body"><div><h3>Golden Finish Murugan Photo</h3><div class="price">₹699</div></div><button class="add-to-cart" data-name="Golden Finish Murugan Photo" data-price="699" data-img="https://images.unsplash.com/photo-1621319332247-ce870cdad56c?auto=format&fit=crop&w=800&q=80">Add to Cart</button></div></article>
+          <article class="card"><img src="https://images.unsplash.com/photo-1604608672516-f1b9b1d37076?auto=format&fit=crop&w=800&q=80" alt="Golden frame Narasimhar photo"><div class="card-body"><div><h3>Golden Frame Narasimhar Photo (A4)</h3><div class="price">₹299</div></div><button class="add-to-cart" data-name="Golden Frame Narasimhar Photo (A4)" data-price="299" data-img="https://images.unsplash.com/photo-1604608672516-f1b9b1d37076?auto=format&fit=crop&w=800&q=80">Add to Cart</button></div></article>
+          <article class="card"><img src="https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=800&q=80" alt="Traditional photo frame size 12 by 16"><div class="card-body"><div><h3>Traditional Photo Frame (12×16)</h3><div class="price">₹1,299</div></div><button class="add-to-cart" data-name="Traditional Photo Frame (12×16)" data-price="1299" data-img="https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=800&q=80">Add to Cart</button></div></article>
+          <article class="card"><img src="https://images.unsplash.com/photo-1567591414240-e9c1e59f3e06?auto=format&fit=crop&w=800&q=80" alt="Lord Ganesha framed photo with peacocks"><div class="card-body"><div><h3>Ganesha Peacock Arch Frame</h3><div class="price">Visit Store</div></div><button class="add-to-cart" data-name="Ganesha Peacock Arch Frame" data-price="0" data-img="https://images.unsplash.com/photo-1567591414240-e9c1e59f3e06?auto=format&fit=crop&w=800&q=80">Add to Cart</button></div></article>
+          <article class="card"><img src="https://images.unsplash.com/photo-1599032909756-5deb82fea3b0?auto=format&fit=crop&w=800&q=80" alt="Radha Krishna floral framed photo"><div class="card-body"><div><h3>Radha Krishna Floral Frame</h3><div class="price">Visit Store</div></div><button class="add-to-cart" data-name="Radha Krishna Floral Frame" data-price="0" data-img="https://images.unsplash.com/photo-1599032909756-5deb82fea3b0?auto=format&fit=crop&w=800&q=80">Add to Cart</button></div></article>
+          <article class="card"><img src="https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&w=800&q=80" alt="Radha Krishna with peacock framed photo"><div class="card-body"><div><h3>Radha Krishna Peacock Frame</h3><div class="price">Visit Store</div></div><button class="add-to-cart" data-name="Radha Krishna Peacock Frame" data-price="0" data-img="https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&w=800&q=80">Add to Cart</button></div></article>
+          <article class="card"><img src="https://images.unsplash.com/photo-1583089892943-e02e5b017b6a?auto=format&fit=crop&w=800&q=80" alt="Radha Krishna playing flute framed photo"><div class="card-body"><div><h3>Radha Krishna Flute Frame</h3><div class="price">Visit Store</div></div><button class="add-to-cart" data-name="Radha Krishna Flute Frame" data-price="0" data-img="https://images.unsplash.com/photo-1583089892943-e02e5b017b6a?auto=format&fit=crop&w=800&q=80">Add to Cart</button></div></article>
+          <article class="card"><img src="https://images.unsplash.com/photo-1609766857326-18a204c2c13a?auto=format&fit=crop&w=800&q=80" alt="Radha Krishna garden framed photo"><div class="card-body"><div><h3>Radha Krishna Garden Frame</h3><div class="price">Visit Store</div></div><button class="add-to-cart" data-name="Radha Krishna Garden Frame" data-price="0" data-img="https://images.unsplash.com/photo-1609766857326-18a204c2c13a?auto=format&fit=crop&w=800&q=80">Add to Cart</button></div></article>
+          <article class="card"><img src="https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?auto=format&fit=crop&w=800&q=80" alt="Radha Krishna palace framed photo"><div class="card-body"><div><h3>Radha Krishna Palace Frame</h3><div class="price">Visit Store</div></div><button class="add-to-cart" data-name="Radha Krishna Palace Frame" data-price="0" data-img="https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?auto=format&fit=crop&w=800&q=80">Add to Cart</button></div></article>
+          <article class="card"><img src="https://images.unsplash.com/photo-1545389336-cf090694435e?auto=format&fit=crop&w=800&q=80" alt="Radha Krishna lanterns framed photo"><div class="card-body"><div><h3>Radha Krishna Lanterns Frame</h3><div class="price">Visit Store</div></div><button class="add-to-cart" data-name="Radha Krishna Lanterns Frame" data-price="0" data-img="https://images.unsplash.com/photo-1545389336-cf090694435e?auto=format&fit=crop&w=800&q=80">Add to Cart</button></div></article>
+          <article class="card"><img src="https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=800&q=80" alt="Radha Krishna temple framed photo"><div class="card-body"><div><h3>Radha Krishna Temple Frame</h3><div class="price">Visit Store</div></div><button class="add-to-cart" data-name="Radha Krishna Temple Frame" data-price="0" data-img="https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=800&q=80">Add to Cart</button></div></article>
+          <article class="card"><img src="https://images.unsplash.com/photo-1616091216791-a5360b5fc78a?auto=format&fit=crop&w=800&q=80" alt="Baby Krishna and Balarama framed photo"><div class="card-body"><div><h3>Baby Krishna &amp; Cow Frame</h3><div class="price">Visit Store</div></div><button class="add-to-cart" data-name="Baby Krishna & Cow Frame" data-price="0" data-img="https://images.unsplash.com/photo-1616091216791-a5360b5fc78a?auto=format&fit=crop&w=800&q=80">Add to Cart</button></div></article>
+          <article class="card"><img src="https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?auto=format&fit=crop&w=800&q=80" alt="Seven running white horses framed photo"><div class="card-body"><div><h3>7 Running Horses Frame</h3><div class="price">Visit Store</div></div><button class="add-to-cart" data-name="7 Running Horses Frame" data-price="0" data-img="https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?auto=format&fit=crop&w=800&q=80">Add to Cart</button></div></article>
+        </div>
+        <h3 class="category-title">✦ Statues &amp; Decorative Items</h3>
+        <div class="cards">
+          <article class="card"><img src="https://images.unsplash.com/photo-1609766857041-ed402ea8069a?auto=format&fit=crop&w=800&q=80" alt="Bronze idol"><div class="card-body"><div><h3>Bronze Idol (6 inch)</h3><div class="price">₹1,999</div></div><button class="add-to-cart" data-name="Bronze Idol (6 inch)" data-price="1999" data-img="https://images.unsplash.com/photo-1609766857041-ed402ea8069a?auto=format&fit=crop&w=800&q=80">Add to Cart</button></div></article>
+          <article class="card"><img src="https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=800&q=80" alt="Radha Krishna temple framed photo"><div class="card-body"><div><h3>Temple Devotional Frame</h3><div class="price">₹2,499</div></div><button class="add-to-cart" data-name="Temple Devotional Frame" data-price="2499" data-img="https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=800&q=80">Add to Cart</button></div></article>
+          <article class="card"><img src="https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?auto=format&fit=crop&w=800&q=80" alt="Seven running white horses decorative frame"><div class="card-body"><div><h3>Decorative Wall Frame</h3><div class="price">₹1,199</div></div><button class="add-to-cart" data-name="Decorative Wall Frame" data-price="1199" data-img="https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?auto=format&fit=crop&w=800&q=80">Add to Cart</button></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container feature-row">
+        <div class="feature-panel">
+          <div class="eyebrow">Our story</div><h2>About Tholan Fancy Centre</h2>
+          <p>Tholan Fancy Centre is your neighbourhood destination for beautiful photos, handcrafted statues and unique decorative pieces. We value traditional art, quality and friendly service.</p>
+          <p>Whether you are decorating your home or choosing a thoughtful gift, we welcome you to explore our collection.</p>
+          <p><strong>Owner:</strong> Tholan</p>
+        </div>
+        <aside class="store-info">
+          <h3>Visit Our Store</h3>
+          <p>📍 18 Andal Sannathi, Srivilliputtur, Tamil Nadu</p>
+          <p>🕘 Monday – Saturday: 09:00 AM – 09:00 PM</p>
+          <p>☎ <a href="tel:+919865815158">+91 98658 15158</a></p>
+          <p>✉ <a href="https://wa.me/919865815158?text=Hello%20Tholan%20Fancy%20Centre" target="_blank" rel="noopener">Chat with us on WhatsApp</a></p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section alt" id="gallery">
+      <div class="container">
+        <div class="section-heading"><div class="eyebrow">A glimpse of our collection</div><h2>Our Gallery</h2><div class="heading-rule"></div></div>
+        <p class="intro">A small selection of our photos, statues and store displays.</p>
+        <div class="gallery">
+          <img src="https://images.unsplash.com/photo-1621319332247-ce870cdad56c?auto=format&fit=crop&w=800&q=80" alt="Murugan framed photo">
+          <img src="https://images.unsplash.com/photo-1604608672516-f1b9b1d37076?auto=format&fit=crop&w=800&q=80" alt="Narasimhar framed photo">
+          <img src="https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=800&q=80" alt="Photo frame collection">
+          <img src="https://images.unsplash.com/photo-1567591414240-e9c1e59f3e06?auto=format&fit=crop&w=800&q=80" alt="Ganesha peacock arch framed photo">
+          <img src="https://images.unsplash.com/photo-1599032909756-5deb82fea3b0?auto=format&fit=crop&w=800&q=80" alt="Radha Krishna floral framed photo">
+          <img src="https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&w=800&q=80" alt="Radha Krishna peacock framed photo">
+          <img src="https://images.unsplash.com/photo-1583089892943-e02e5b017b6a?auto=format&fit=crop&w=800&q=80" alt="Radha Krishna flute framed photo">
+          <img src="https://images.unsplash.com/photo-1609766857326-18a204c2c13a?auto=format&fit=crop&w=800&q=80" alt="Radha Krishna garden framed photo">
+          <img src="https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?auto=format&fit=crop&w=800&q=80" alt="Radha Krishna palace framed photo">
+          <img src="https://images.unsplash.com/photo-1545389336-cf090694435e?auto=format&fit=crop&w=800&q=80" alt="Radha Krishna lanterns framed photo">
+          <img src="https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=800&q=80" alt="Radha Krishna temple framed photo">
+          <img src="https://images.unsplash.com/photo-1616091216791-a5360b5fc78a?auto=format&fit=crop&w=800&q=80" alt="Baby Krishna and cow framed photo">
+          <img src="https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?auto=format&fit=crop&w=800&q=80" alt="Seven running white horses framed photo">
+          <img src="https://images.unsplash.com/photo-1609766857041-ed402ea8069a?auto=format&fit=crop&w=800&q=80" alt="Bronze statue">
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-heading"><div class="eyebrow">We would love to hear from you</div><h2>Contact Us</h2><div class="heading-rule"></div></div>
+        <div class="contact-grid">
+          <div class="contact-box">
+            <h3>Send an Enquiry</h3>
+            <form id="contactForm">
+              <label for="name">Your Name</label><input id="name" required placeholder="Enter your name">
+              <label for="contactInfo">Phone or Email</label><input id="contactInfo" required placeholder="Enter your phone number or email">
+              <label for="message">Your Message</label><textarea id="message" placeholder="How can we help you?"></textarea>
+              <button class="button" type="submit">Send via WhatsApp</button>
+            </form>
+          </div>
+          <div class="contact-box">
+            <h3>Tholan Fancy Centre</h3>
+            <p><strong>Address:</strong> 18 Andal Sannathi, Srivilliputtur, Tamil Nadu</p>
+            <p><strong>Phone:</strong> <a href="tel:+919865815158">+91 98658 15158</a></p>
+            <p><strong>Opening Hours:</strong> Mon–Sat, 09:00 AM–09:00 PM</p>
+            <p>For product availability, custom photo frames and orders, contact us directly.</p>
+            <a class="button" href="https://wa.me/919865815158?text=Hello%20Tholan%20Fancy%20Centre" target="_blank" rel="noopener">Chat on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Cart Drawer -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button class="cart-close" type="button" id="closeCartBtn" aria-label="Close cart">&times;</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <p class="cart-empty">Your cart is empty.</p>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total"><span>Total</span><span id="cartTotal">₹0</span></div>
+      <button class="button" type="button" id="checkoutBtn">Order via WhatsApp</button>
+    </div>
+  </aside>
+
+  <footer>
+    <strong>Tholan Fancy Centre</strong>
+    <p>Tradition • Art • Elegance</p>
+    <div class="footer-links"><a href="#home">Home</a><a href="#products">Products</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></div>
+    <p style="margin-top:14px;font-size:13px">© <span id="year"></span> Tholan Fancy Centre. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    document.getElementById('contactForm').addEventListener('submit', function (event) {
+      event.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const contact = document.getElementById('contactInfo').value.trim();
+      const message = document.getElementById('message').value.trim();
+      const text = `Hello Tholan Fancy Centre,%0AName: ${encodeURIComponent(name)}%0AContact: ${encodeURIComponent(contact)}%0AMessage: ${encodeURIComponent(message)}`;
+      window.open(`https://wa.me/919865815158?text=${text}`, '_blank');
+    });
+
+    // Cart Logic
+    const cart = [];
+    const cartDrawer = document.getElementById('cartDrawer');
+    const cartOverlay = document.getElementById('cartOverlay');
+    const cartItemsEl = document.getElementById('cartItems');
+    const cartCountEl = document.getElementById('cartCount');
+    const cartTotalEl = document.getElementById('cartTotal');
+
+    function openCart() {
+      cartDrawer.classList.add('open');
+      cartOverlay.classList.add('open');
+    }
+    function closeCart() {
+      cartDrawer.classList.remove('open');
+      cartOverlay.classList.remove('open');
+    }
+
+    document.getElementById('openCartBtn').addEventListener('click', openCart);
+    document.getElementById('closeCartBtn').addEventListener('click', closeCart);
+    cartOverlay.addEventListener('click', closeCart);
+
+    function renderCart() {
+      const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
+      cartCountEl.textContent = totalQty;
+
+      if (cart.length === 0) {
+        cartItemsEl.innerHTML = '<p class="cart-empty">Your cart is empty.</p>';
+        cartTotalEl.textContent = '₹0';
+        return;
+      }
+
+      let subtotal = 0;
+      cartItemsEl.innerHTML = cart.map((item, idx) => {
+        const lineTotal = item.price * item.qty;
+        subtotal += lineTotal;
+        const priceLabel = item.price > 0 ? `₹${item.price.toLocaleString('en-IN')}` : 'Visit Store / Enquire';
+        return `
+          <div class="cart-item">
+            <img src="${item.img}" alt="${item.name}">
+            <div class="cart-item-info">
+              <div class="cart-item-title">${item.name}</div>
+              <div class="cart-item-price">${priceLabel}</div>
+              <div class="cart-qty">
+                <button type="button" onclick="changeQty(${idx}, -1)">-</button>
+                <span>${item.qty}</span>
+                <button type="button" onclick="changeQty(${idx}, 1)">+</button>
+              </div>
+            </div>
+            <button class="cart-remove" type="button" onclick="removeItem(${idx})">Remove</button>
+          </div>
+        `;
+      }).join('');
+
+      cartTotalEl.textContent = `₹${subtotal.toLocaleString('en-IN')}`;
+    }
+
+    window.changeQty = function(idx, delta) {
+      cart[idx].qty += delta;
+      if (cart[idx].qty <= 0) cart.splice(idx, 1);
+      renderCart();
+    };
+
+    window.removeItem = function(idx) {
+      cart.splice(idx, 1);
+      renderCart();
+    };
+
+    document.querySelectorAll('.add-to-cart').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const name = btn.dataset.name;
+        const price = Number(btn.dataset.price) || 0;
+        const img = btn.dataset.img;
+        const existing = cart.find(item => item.name === name);
+        if (existing) {
+          existing.qty += 1;
+        } else {
+          cart.push({ name, price, img, qty: 1 });
+        }
+        renderCart();
+        openCart();
+      });
+    });
+
+    document.getElementById('checkoutBtn').addEventListener('click', () => {
+      if (cart.length === 0) {
+        alert('Your cart is empty. Please add an item first.');
+        return;
+      }
+      let lines = cart.map(item => {
+        const p = item.price > 0 ? `₹${item.price * item.qty}` : 'Enquire price';
+        return `- ${item.name} x ${item.qty} (${p})`;
+      }).join('%0A');
+      const total = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+      const text = `Hello Tholan Fancy Centre,%0AI would like to order:%0A${lines}%0ATotal: ₹${total.toLocaleString('en-IN')}`;
+      window.open(`https://wa.me/919865815158?text=${text}`, '_blank');
+    });
+  </script>
+</body>
+</html>
